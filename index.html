@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JVD Tech Solutions | Automation, AI & Business Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+/* Navigation */
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:500;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1d4ed8,
+        #06b6d4
+    );
+    background-size:300% 300%;
+    animation:gradientMove 10s ease infinite;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:900px;
+    margin:auto;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 30px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+/* Sections */
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#64748b;
+    margin-bottom:40px;
+}
+
+/* Stats */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.stat{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.stat h3{
+    color:#2563eb;
+    font-size:38px;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:8px;
+}
+
+/* About */
+.about{
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    color:white;
+    border-radius:20px;
+    padding:60px;
+}
+
+/* Contact */
+.contact{
+    background:#e0f2fe;
+    text-align:center;
+    border-radius:20px;
+    padding:50px;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .section-title{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">JVD Tech Solutions</div>
+
+    <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <h1>Automate. Innovate. Support.</h1>
+
+    <p>
+        Helping businesses reduce manual effort through AI,
+        Automation, Microsoft Technologies, and Custom Software Solutions.
+    </p>
+
+    <a href="#contact" class="btn">
+        Get Free Consultation
+    </a>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">Why Choose Us</h2>
+
+    <p class="subtitle">
+        Delivering measurable business outcomes through technology.
+    </p>
+
+    <div class="stats">
+
+        <div class="stat">
+            <h3>8+</h3>
+            <p>Years Experience</p>
+        </div>
+
+        <div class="stat">
+            <h3>80%</h3>
+            <p>Manual Effort Reduction</p>
+        </div>
+
+        <div class="stat">
+            <h3>20+</h3>
+            <p>Automation Projects</p>
+        </div>
+
+        <div class="stat">
+            <h3>24h</h3>
+            <p>Support Response</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="services">
+
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Microsoft Power Platform</h3>
+            <ul>
+                <li>Power Apps</li>
+                <li>Power Automate</li>
+                <li>Power BI</li>
+                <li>Power Pages</li>
+                <li>Dataverse</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>SharePoint Solutions</h3>
+            <ul>
+                <li>SharePoint Online</li>
+                <li>Document Management</li>
+                <li>Workflows</li>
+                <li>Administration</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>AI & Copilot</h3>
+            <ul>
+                <li>Copilot Studio</li>
+                <li>AI Agents</li>
+                <li>Chatbots</li>
+                <li>Document Processing</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Python Development</h3>
+            <ul>
+                <li>Desktop Applications</li>
+                <li>Automation Tools</li>
+                <li>API Integrations</li>
+                <li>Custom Business Apps</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Automation Solutions</h3>
+            <ul>
+                <li>UiPath</li>
+                <li>Playwright</li>
+                <li>Selenium</li>
+                <li>PowerShell</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Data & Reporting</h3>
+            <ul>
+                <li>SQL Development</li>
+                <li>Power BI Dashboards</li>
+                <li>Excel Dashboards</li>
+                <li>Excel VBA</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Existing Tool Support</h3>
+            <ul>
+                <li>Bug Fixes</li>
+                <li>Enhancements</li>
+                <li>Performance Improvements</li>
+                <li>Maintenance</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="section-title">Success Stories</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Healthcare Claims Automation</h3>
+            <p>
+                Automated EDI 837 processing and report generation.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>PDF Data Extraction</h3>
+            <p>
+                Extracted structured information from complex documents.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Workflow Automation</h3>
+            <p>
+                Automated approval processes and notifications.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Web Automation Bots</h3>
+            <p>
+                Automated browser-based business processes.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about">
+
+    <div class="about">
+
+        <h2 class="section-title">About</h2>
+
+        <p>
+            JVD Tech Solutions with over 8 years of experience delivering business automation,
+            AI, Power Platform, SharePoint, Python, and RPA solutions.
+        </p>
+
+        <br>
+
+        <p>
+            Microsoft Certified:
+        </p>
+
+        <ul>
+            <li>PL-900</li>
+            <li>AZ-900</li>
+            <li>PL-500</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="cta">
+
+        <h2>
+            Still Spending Time on Repetitive Tasks?
+        </h2>
+
+        <br>
+
+        <p>
+            Let JVD Tech Solutions help you automate,
+            optimize, and grow.
+        </p>
+
+        <a href="#contact" class="btn">
+            Request Free Demo
+        </a>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <div class="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Interested in automating your business processes?
+        </p>
+
+        <br>
+
+        <p>
+            <strong>Email:</strong>
+            jvdtechsolution1709@gmail.com
+        </p>
+
+        <p>
+            <strong>Company:</strong>
+            JVD Tech Solutions
+        </p>
+
+        <p>
+            <strong>Response Time:</strong>
+            Within 24 Hours
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 JVD Tech Solutions | All Rights Reserved
+</footer>
+
+</body>
+</html>
